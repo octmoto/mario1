@@ -13,7 +13,7 @@ const scoreInterval = setInterval(() => {
     // เงื่อนไข: เมื่อครบ 100%
     if (score >= 100) {
         clearInterval(scoreInterval); // หยุดนับเลข
-        scoreContainer.innerHTML = '✅ เรนเดอร์เสร็จสมบูรณ์!'; // เปลี่ยนข้อความบนหน้าจอ
+        scoreContainer.innerHTML = 'เรนเดอร์เสร็จสมบูรณ์!'; // เปลี่ยนข้อความบนหน้าจอ
         scoreContainer.style.color = '#2ecc71'; // เปลี่ยนเป็นสีเขียวให้ดูว่าเสร็จแล้ว (แถมให้ครับ)
     }
 }, 1000); // ปรับความเร็วตรงนี้ (1000 = 1 วินาทีต่อ 1%)
@@ -51,7 +51,7 @@ const loop = setInterval(() => {
         clearInterval(scoreInterval);
         
         // แจ้งเตือนเมื่อเรนเดอร์ค้าง (แพ้)
-        scoreContainer.innerHTML = '❌ เรนเดอร์ค้าง! (Game Over)';
+        scoreContainer.innerHTML = '(Game Over)';
         scoreContainer.style.color = '#e74c3c';
     }
 }, 10);
